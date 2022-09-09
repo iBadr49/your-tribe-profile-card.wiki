@@ -11,6 +11,6 @@
 5. Meer aandacht geven aan de tekst veel tekst zonder foto's en background kleur.
 6. 2 pagina's te linken met een Button. Wou ook een mooie background geven met animatie en een CONTACT Button.
 7. Kleur contrast en grootte tekst (NAAM), rest niet zo belangrijk. 
-8. Aandacht geven aan het design van het kaartje en een mooie Hover Button maken.
+8. Veel witte ruimte, meer aandacht geven aan het design van het kaartje en een mooie Hover Button maken.
 
 _Tips:_ Meer kleuren gebruiken in je schets.
