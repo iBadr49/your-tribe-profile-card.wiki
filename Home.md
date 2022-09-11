@@ -1,1 +1,3 @@
-Welcome to the your-tribe-profile-card wiki!
+# Welcome to _Badr's_ Wiki!
+
+Enjoy ur Reading.
