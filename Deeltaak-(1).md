@@ -20,10 +20,13 @@ Ik heb wat Css-Basics gebruikt om (kleuren) te veranderen. Zoals JE HIERONDER ZI
 Ik wou een (Flip Button) toevoegen RECHTS BOVEN in Versie1 maar het lukte mij niet dus ik heb een nieuwe andere visitekaartje gemaakt en dat was mijn versie(2). Eigenlijk ik heb gewoon een andere voorbeeld gebruikt.  Bron: https://freefrontend.com/css-profile-cards/
  
 Ik  heb weer wat basic css gebruikt om (kleuren-foto's-Background ..) te veranderen. Ook een schets van gemaakt.  
-Ik heb een :hover selector gebruikt, dus er gebeurd iets wanneer de muis-cursor over de afbeelding of knop gaat. </br>
-:active selector om links te stylen wanneer u erop klikt. </br>
-:link selector om die links naar andere pagina's te stylen. </br>
-
+Ik heb een :hover selector gebruikt, dus er gebeurd iets wanneer de muis-cursor over de afbeelding of knop gaat. <br>
+:active selector om links te stylen wanneer u erop klikt. <br>
+:link selector om die links naar andere pagina's te stylen. <br>
+Ik heb ook paar properties gebruikt bv: <br>
+Gradient-background en dat is een kleurverloop specificeert een reeks positieafhankelijke kleuren, die worden gebruikt om een ​​gebied te vullen. <br>
+Border-radius gebruikt en dat definieert de vorm van de randhoeken van een element.
+ 
 HIERONDER ga ik je de hover effect laten zien:
 
 BEFORE HOVERING
