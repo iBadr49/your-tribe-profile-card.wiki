@@ -1,3 +1,4 @@
 # Welcome to _Badr's_ Wiki!
 
-Enjoy ur Reading.
+* [Deeltaak 1](https://github.com/iBadr49/your-tribe-profile-card/wiki/Deeltaak-(1))
+* [Deeltaak 2]()
